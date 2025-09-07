@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>ThingsExplorerButton</defName>
+    <label>things explorer</label>
+    <buttonVisible>True</buttonVisible>
+    <order>133</order>
+    <iconPath>UI/ThingsExplorer/Icon</iconPath>
+    <tabWindowClass>ThingsExplorer.MainTabWindow_ThingsExplorer</tabWindowClass>
+  </MainButtonDef>
+</Defs>
+
+
